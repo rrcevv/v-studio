@@ -5,55 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>V Studio — лендинги для товаров и услуг</title>
-<meta name="description" content="Одностраничные сайты для товаров и услуг. 10 000 ₽, до пяти блоков, срок разработки 1–3 дня.">
+<meta name="description" content="Лендинг под ключ за 7 000 ₽ или дизайн за 2 000 ₽.">
 <style>
+:root{--ink:#191a18;--muted:#62645f;--rule:#d2d3ce;--ease:cubic-bezier(.2,.75,.25,1)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:#fff;color:#191b19;font:400 1rem/1.48 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{width:min(94%,1580px);margin:auto}
-header,nav,.meta,.actions,footer{display:flex;align-items:center;justify-content:space-between}
-header{min-height:64px;border-bottom:1px solid #d2d3d0;font-size:.875rem}
-nav{gap:24px}
-a{color:inherit;text-decoration:none;transition:background-color .25s,color .25s,border-color .25s}
-nav a,.brand,.up{padding:10px 4px}.brand{font-weight:600;letter-spacing:-.05em}
-a:hover,a:focus-visible{color:#fff;background:#252825}
-a:focus-visible{outline:2px solid #626762;outline-offset:3px}
-h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-weight:400}
-h1{font-size:min(20.9vw,352px);letter-spacing:-.07em;line-height:.84;margin:.21em 0 .075em -.045em;white-space:nowrap}
-.meta{gap:1em;font-size:.93rem;letter-spacing:-.018em;padding:8px 0 16px}
-.hero-img{width:100%;height:auto;display:block;aspect-ratio:1600/610;object-fit:cover}
-.intro,.split{display:grid;grid-template-columns:1fr 2fr;gap:3vw}
-.intro{padding:clamp(42px,7vw,108px) 0}.intro p{max-width:25em;font-size:clamp(1.5rem,3vw,3.25rem);line-height:1.1;letter-spacing:-.047em;text-wrap:pretty}
-.actions{justify-content:flex-start;gap:8px;flex-wrap:wrap;margin-top:28px}
-.btn{border:1px solid #242624;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;font-size:.93rem}.primary{background:#202320;color:white}.primary:hover,.primary:focus-visible{background:#535953;border-color:#535953}
-section.split{border-top:1px solid #bfc2be;padding:clamp(35px,5vw,78px) 0 clamp(70px,9vw,150px)}
-h2{font-size:clamp(2rem,4.4vw,5rem);letter-spacing:-.063em;line-height:.99;text-wrap:balance}
-.section-label{font-size:.875rem}
-.projects{margin-top:36px}.project{padding:24px 0;border-top:1px solid #d2d3d0}.project h3,.step h3{font-size:clamp(1.3rem,2.5vw,2.6rem);letter-spacing:-.045em;line-height:1.13}.project p,.note{color:#525650}.project p{margin-top:6px}
-ul{padding:0;list-style:none;margin:32px 0 18px}li{border-top:1px solid #d2d3d0;padding:16px 0;font-size:clamp(1rem,1.5vw,1.4rem);letter-spacing:-.02em}
-.step{display:grid;grid-template-columns:2.5rem 1fr;gap:12px;border-top:1px solid #d2d3d0;padding:24px 0}.step:first-of-type{margin-top:34px}.step p{margin-top:12px;max-width:62ch}.num{font-variant-numeric:tabular-nums}
-.note{max-width:56ch}.contact p{max-width:46ch;margin:24px 0 0;font-size:clamp(1.1rem,1.7vw,1.6rem);letter-spacing:-.025em}
-footer{border-top:1px solid #d2d3d0;padding:12px 0 22px;font-size:.875rem}
-@media(max-width:650px){.wrap{width:calc(100% - 32px)}header{min-height:55px}nav{gap:10px}.meta{align-items:flex-start;flex-direction:column;gap:4px;padding:4px 0 16px}.meta span:last-child{color:#555a55}.hero-img{height:clamp(200px,56vw,330px);object-position:48% center}h1{font-size:20.6vw;margin-top:.35em;margin-bottom:.12em}.intro,.split{display:block}.intro{padding:36px 0 56px}.section-label{margin-bottom:22px}.intro p{font-size:1.65rem}.actions{gap:6px}.btn{padding:10px 13px}.step{grid-template-columns:24px 1fr;gap:8px}.projects{margin-top:24px}.project{padding:18px 0}}
-@media(max-width:350px){nav{gap:4px}header{font-size:.8rem}.actions{display:grid}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:#fff;color:var(--ink);font:400 1rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}
+.wrap{width:min(calc(100% - 40px),1440px);margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3,b{font-weight:400}
+header,nav,footer,.actions,.price{display:flex;align-items:center}
+header,footer{justify-content:space-between;border-bottom:1px solid var(--rule);min-height:68px}
+nav{gap:clamp(8px,2vw,32px)}
+a{color:inherit;text-decoration:none}
+.textlink{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem;padding:0 4px;transition:color .25s,background-color .25s}
+.textlink:is(:hover,:focus-visible){background:var(--ink);color:white}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.brand{font-weight:600;letter-spacing:-.06em}
+.hero{padding:clamp(72px,9vw,150px) 0 clamp(100px,13vw,200px)}
+h1{font-size:clamp(3.75rem,20.4vw,318px);letter-spacing:-.075em;line-height:.94;white-space:nowrap;margin-left:-.04em}
+.mask{display:block;overflow:hidden;padding-bottom:.05em}
+.line{display:block;animation:rise 1s var(--ease) both}
+.hero-copy{margin:clamp(48px,6vw,96px) 0 0 auto;max-width:58rem;width:67%}
+.lead,.section-title{font-size:clamp(2.3rem,5.7vw,6rem);line-height:1.02;letter-spacing:-.063em}
+.lead .mask+.mask{margin-top:-.06em}
+.lead .line{animation-delay:.1s}.lead .mask:nth-child(2) .line{animation-delay:.2s}
+.summary{margin-top:24px;color:var(--muted)}
+del{color:var(--muted);text-decoration-thickness:.075em}
+.summary strong{color:var(--ink);font-weight:500}
+.actions{gap:10px;flex-wrap:wrap;margin-top:32px}
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 18px;min-height:50px;border:1px solid var(--ink);transition:color .32s,transform .32s var(--ease);background:white}
+.btn::before{content:"";position:absolute;z-index:-1;inset:-1px;background:var(--ink);transform:translateY(101%);transition:transform .36s var(--ease)}
+.btn::after{content:"";width:7px;height:7px;background:currentColor;transition:transform .36s var(--ease)}
+.btn:is(:hover,:focus-visible,:active){color:white;transform:translateY(-2px)}
+.btn:is(:hover,:focus-visible,:active)::before{transform:translateY(0)}
+.btn:is(:hover,:focus-visible,:active)::after{transform:rotate(90deg) scale(1.3)}
+.primary{background:var(--ink);color:white}.primary::before{background:#fff}.primary:is(:hover,:focus-visible,:active){color:var(--ink)}
+.section{border-top:1px solid var(--rule);padding:clamp(54px,7vw,112px) 0 clamp(100px,12vw,192px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4vw}
+.section-title{font-size:clamp(2.15rem,4vw,4rem)}
+.row{padding:26px 0;border-top:1px solid var(--rule)}.row:first-child{padding-top:0;border-top:0}
+h3,.amount{font-size:clamp(1.55rem,2.65vw,2.8rem);line-height:1.1;letter-spacing:-.045em}
+.row p,.plan p,.contact p{max-width:48ch;margin-top:12px;color:var(--muted)}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.plan h3{font-size:1.15rem;letter-spacing:-.025em}.price{gap:12px;flex-wrap:wrap;min-height:58px;margin:12px 0 18px}.amount{white-space:nowrap}.note{margin-top:34px;color:var(--muted);font-size:.95rem}
+.steps{margin:0;padding:0;list-style:none;counter-reset:step}.steps li{counter-increment:step;display:grid;grid-template-columns:2rem 1fr;gap:12px}.steps li::before{content:counter(step,decimal-leading-zero);color:var(--muted)}
+.contact p{margin:0;font-size:clamp(1.25rem,2.2vw,2rem);line-height:1.25;letter-spacing:-.03em}
+footer{border:0;border-top:1px solid var(--rule);padding:16px 0;font-size:.875rem}
+@keyframes rise{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@media(min-width:780px){.wrap{width:min(92%,1440px)}}
+@media(max-width:779px){.hero-copy{width:100%}.section{grid-template-columns:1fr;gap:44px}.plans{gap:32px}.summary{font-size:.94rem}.actions{gap:8px}.btn{font-size:.94rem;gap:14px}}
+@media(max-width:520px){.plans{grid-template-columns:1fr;gap:32px}.plan+.plan{border-top:1px solid var(--rule);padding-top:30px}.price{margin:10px 0;min-height:36px}.hero .actions{align-items:stretch}.hero .btn{flex:1;padding:13px 10px;gap:5px}.row{padding:22px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body id="top"><div class="wrap">
-<header><a class="brand" href="#top">V STUDIO</a><nav aria-label="Навигация"><a href="#works">Работы</a><a href="#process">Процесс</a><a href="#contact">Контакт</a></nav></header>
+<header><a class="textlink brand" href="#top">V STUDIO</a><nav aria-label="Навигация"><a class="textlink" href="#works">Работы</a><a class="textlink" href="#price">Тарифы</a><a class="textlink" href="#contact">Контакт</a></nav></header>
 <main>
-<section aria-labelledby="title"><h1 id="title">V STUDIO</h1>
-<div class="meta"><span>Лендинги для товаров и услуг</span><span>10 000 ₽ · до 5 блоков · 1–3 дня</span></div>
-<img class="hero-img" src="gallery.jpg" width="1600" height="610" alt="Композиция из металлических букв V в светлой галерее">
-<div class="intro"><div></div><div><p>Я разрабатываю одностраничные сайты, где ваши клиенты могут познакомиться с продуктом, узнать условия и сделать заказ. Продумываю структуру, собираю страницу и публикую её на вашем домене.</p>
-<div class="actions"><a class="btn primary" href="#works">Посмотреть работы</a><a class="btn" href="#contact">Обсудить проект</a></div></div></div></section>
-<section class="split" id="works"><div class="section-label">Портфолио</div><div><h2>Мои работы</h2><div class="projects"><article class="project"><h3>Наставничество по видеосъёмке</h3><p>Лендинг программы обучения.</p></article><article class="project"><h3>«Поле»</h3><p>Концепт сайта для бренда керамики.</p></article></div></div></section>
-<section class="split" id="price"><div class="section-label">Стоимость</div><div><h2>Что входит в 10 000 ₽</h2><ul><li>Структура страницы до пяти блоков под вашу задачу.</li><li>Разработка дизайна и сборка сайта на основе ваших текстов и фотографий.</li><li>Адаптация для телефона и компьютера.</li><li>Кнопка для заказа, записи или перехода в переписку.</li><li>Два раунда правок и публикация на вашем домене.</li></ul><p class="note">Домен и хостинг оформляются на вас и оплачиваются отдельно. Я помогаю их подключить.</p></div></section>
-<section class="split" id="process"><div class="section-label">Процесс</div><div><h2>Как я работаю</h2>
-<article class="step"><span class="num">01</span><div><h3>Обсуждаем задачу</h3><p>Вы рассказываете, что продаёте, кто ваши клиенты и как им удобнее оформить заказ. Присылаете тексты, фотографии и условия покупки или записи. Я предлагаю структуру страницы. До начала работы мы согласуем, что войдёт в лендинг и к какой дате он будет готов.</p></div></article>
-<article class="step"><span class="num">02</span><div><h3>Выбираем направление и согласуем первый экран</h3><p>Если у вас есть референсы, пришлите ссылки или скриншоты и расскажите, что именно вам нравится. Я возьму эти идеи за основу и адаптирую их под ваш продукт. Если пока сложно представить будущий сайт, разработаем дизайн вместе. Я подберу примеры, мы обсудим варианты, а затем я покажу первый экран, чтобы вы могли оценить результат и предложить изменения.</p></div></article>
-<article class="step"><span class="num">03</span><div><h3>Собираю сайт</h3><p>После согласования первого экрана собираю остальные блоки, размещаю ваши материалы и подключаю кнопку заказа. Отправляю ссылку на предварительную версию. Вы можете открыть сайт на своём телефоне или компьютере, пройти путь клиента и прислать замечания.</p></div></article>
-<article class="step"><span class="num">04</span><div><h3>Вношу правки и публикую</h3><p>Вношу согласованные изменения, проверяю ссылки и кнопку заказа. После вашего подтверждения публикую сайт на вашем домене. Вы получаете готовую ссылку, которую можно разместить в профиле, добавить в объявление или отправить клиенту.</p></div></article>
-<p class="note"><strong>Срок разработки — 1–3 дня</strong> после получения материалов и согласования задачи. Точную дату запуска определяем заранее.</p></div></section>
-<section class="split contact" id="contact"><div class="section-label">Контакт</div><div><h2>Обсудим ваш сайт?</h2><p>Напишите, что вы продаёте, как сейчас принимаете заказы и к какой дате нужна страница. Если есть примеры сайтов, которые вам нравятся, приложите ссылки.</p></div></section></main>
-<footer><span>V Studio</span><a class="up" href="#top">Наверх</a></footer></div></body></html>
+<section class="hero" aria-labelledby="title">
+<h1 id="title"><span class="mask"><span class="line">V STUDIO</span></span></h1>
+<div class="hero-copy">
+<p class="lead"><span class="mask"><span class="line">Лендинги для</span></span><span class="mask"><span class="line">товаров и услуг</span></span></p>
+<p class="summary"><del aria-label="Прежняя цена 10 000 рублей">10 000 ₽</del> &nbsp;<strong>7 000 ₽</strong> · до 5 блоков · 1–3 дня</p>
+<div class="actions"><a class="btn primary" href="#works">Посмотреть работы</a><a class="btn" href="#contact">Обсудить проект</a></div>
+</div></section>
+<section class="section" id="works"><h2 class="section-title">Мои работы</h2><div>
+<article class="row"><h3>Наставничество по видеосъёмке</h3><p>Лендинг программы обучения.</p></article>
+<article class="row"><h3>«Поле»</h3><p>Концепт сайта для бренда керамики.</p></article>
+</div></section>
+<section class="section" id="price"><h2 class="section-title">Тарифы</h2><div><div class="plans">
+<article class="plan"><h3>Лендинг под ключ</h3><div class="price"><b class="amount">7 000 ₽</b><del>10 000 ₽</del></div><p>До пяти блоков. Продумываю структуру, делаю дизайн, собираю сайт и подключаю кнопку заказа.</p><p>Два раунда правок и публикация на вашем домене.</p></article>
+<article class="plan"><h3>Дизайн лендинга</h3><div class="price"><b class="amount">2 000 ₽</b></div><p>Продумываю структуру и оформляю до пяти блоков. Вы получаете макеты для телефона и компьютера в Figma для передачи разработчику.</p></article>
+</div><p class="note">Домен и хостинг оплачиваются отдельно. Помогу их подключить.</p></div></section>
+<section class="section" id="process"><h2 class="section-title">Как я работаю</h2><ol class="steps">
+<li class="row"><div><h3>Обсуждаем задачу</h3><p>Вы присылаете тексты и фото. Вместе определяем структуру и дату запуска.</p></div></li>
+<li class="row"><div><h3>Выбираем направление</h3><p>Показываю первый экран. Вы оцениваете стиль и предлагаете изменения.</p></div></li>
+<li class="row"><div><h3>Собираю сайт</h3><p>Верстаю остальные блоки и отправляю ссылку для проверки на вашем телефоне.</p></div></li>
+<li class="row"><div><h3>Вношу правки и публикую</h3><p>Проверяю ссылки и запускаю сайт после вашего подтверждения. Срок — 1–3 дня после получения материалов и согласования задачи.</p></div></li>
+</ol></section>
+<section class="section contact" id="contact"><h2 class="section-title">Обсудим ваш сайт?</h2><p>Расскажите, что вы продаёте, как принимаете заказы и к какой дате нужен сайт. Если есть референсы, приложите ссылки.</p></section>
+</main><footer><span>V Studio</span><a class="textlink" href="#top">Наверх</a></footer></div></body></html>
