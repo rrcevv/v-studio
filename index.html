@@ -6,6 +6,20 @@
 <meta name="theme-color" content="#ffffff">
 <title>V Studio — лендинги для товаров и услуг</title>
 <meta name="description" content="Лендинг под ключ за 7 000 ₽ или дизайн за 2 000 ₽.">
+<script>
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+function resetEntryPosition() {
+  if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+  window.scrollTo({top: 0, left: 0, behavior: 'instant'});
+}
+
+resetEntryPosition();
+window.addEventListener('pageshow', event => {
+  // Keep a section chosen by the visitor while the previews are loading.
+  if (event.persisted || !location.hash) resetEntryPosition();
+});
+</script>
 <style>
 :root{--ink:#191a18;--muted:#62645f;--rule:#d2d3ce;--ease:cubic-bezier(.2,.75,.25,1)}
 *{box-sizing:border-box}
