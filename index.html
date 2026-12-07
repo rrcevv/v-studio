@@ -113,14 +113,14 @@ dialog{border:0;width:min(820px,94%);padding:0;color:var(--ink)}dialog .ceramic{
  .bar .textlink:hover{background:#000;color:#fff}
 }
 
-header nav .textlink:is(:hover,:active,:focus-visible){background:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+header nav .textlink:is(:hover,:active,:focus-visible){background:transparent;color:#62645f;text-decoration:none}
 .btn .action-arrow{width:16px;height:16px}
 @media (hover:hover) and (pointer:fine){
- .actions .btn{position:relative;overflow:hidden;transition:background-color .72s ease-in-out,color .72s ease-in-out}
- .btn-label{transition:opacity .28s ease}
- .actions .btn .action-arrow{position:absolute;left:50%;top:50%;width:auto;height:72%;aspect-ratio:1;color:white;opacity:0;transform:translate(-55%,-45%);transition:opacity .38s ease,transform .58s var(--ease)}
+ .actions .btn{position:relative;overflow:hidden;transition:background-color .22s ease-out,color .22s ease-out}
+ .btn-label{transition:opacity .12s ease-out}
+ .actions .btn .action-arrow{position:absolute;left:50%;top:50%;width:auto;height:72%;aspect-ratio:1;color:white;opacity:0;transform:translate(-53%,-47%);transition:opacity .16s ease-out,transform .2s var(--ease)}
  .actions .btn:hover .btn-label{opacity:0}
- .actions .btn:hover .action-arrow{opacity:1;transform:translate(-50%,-50%);transition-delay:.12s}
+ .actions .btn:hover .action-arrow{opacity:1;transform:translate(-50%,-50%)}
  .actions .btn:focus-visible:not(:hover) .action-arrow{opacity:0}
 }
 </style>
