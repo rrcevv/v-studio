@@ -132,14 +132,15 @@ footer>span{font-family:inherit;font-size:1rem;font-weight:400;line-height:1.5;l
 
 header .brand{position:relative;width:76px;padding:0;background:transparent;color:var(--ink);justify-content:flex-start}
 header .brand:is(:hover,:active,:focus-visible){background:transparent;color:var(--ink)}
-.brand svg{overflow:visible}.brand rect{transition:transform .58s ease-in-out var(--delay),opacity .48s ease-in-out var(--delay)}
-.brand-name{position:absolute;left:0;white-space:nowrap;font-size:1rem;letter-spacing:-.04em;opacity:0;transform:translateY(-7px);transition:opacity .38s ease,transform .5s ease;pointer-events:none}
+.brand svg{overflow:visible;transition:opacity .52s ease,transform .62s cubic-bezier(.22,.68,.2,1)}
+.brand rect{transition:none}
+.brand-name{position:absolute;left:0;white-space:nowrap;font-size:1rem;letter-spacing:-.04em;opacity:0;transform:translateX(-10px);transition:opacity .5s ease,transform .62s cubic-bezier(.22,.68,.2,1);pointer-events:none}
 @media(hover:hover) and (pointer:fine){
- header .brand:hover rect{transform:translate(var(--drift),var(--fall));opacity:0}
- header .brand:hover .brand-name{opacity:1;transform:translateY(0);transition-duration:.6s;transition-delay:.19s}
+ header .brand:hover svg{opacity:0;transform:translateX(14px)}
+ header .brand:hover .brand-name{opacity:1;transform:translateX(0)}
 }
-header .brand:focus-visible rect{opacity:0}
-header .brand:focus-visible .brand-name{opacity:1;transform:translateY(0)}
+header .brand:focus-visible svg{opacity:0;transform:translateX(14px)}
+header .brand:focus-visible .brand-name{opacity:1;transform:translateX(0)}
 </style>
 </head>
 <body id="top"><div class="wrap">
