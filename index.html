@@ -199,6 +199,13 @@ header .brand:focus-visible .brand-name>span{opacity:1;transform:translateX(0)}
   100%{transform:translateY(0);opacity:1}
 }
 @media(prefers-reduced-motion:reduce){.workgroup .site-window>img{animation:none;will-change:auto}}
+
+.workgroup .site-window-static>img{transform-origin:50% 0;animation:badge-sway 4.8s ease-in-out infinite;will-change:transform}
+@keyframes badge-sway{
+  0%,100%{transform:rotate(-1.6deg) scale(1.07)}
+  50%{transform:rotate(1.6deg) scale(1.07)}
+}
+@media(prefers-reduced-motion:reduce){.workgroup .site-window-static>img{animation:none;transform:none;will-change:auto}}
 </style>
 </head>
 <body id="top"><div class="wrap">
