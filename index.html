@@ -170,6 +170,17 @@ header .brand:focus-visible .brand-name>span{opacity:1;transform:translateX(0)}
  .workgroup figure{width:100%}.workgroup[aria-hidden="true"]{display:none}
 }
 @media(prefers-reduced-motion:reduce) and (max-width:620px){.workgroup{grid-template-columns:1fr}}
+
+@media(max-width:779px){
+ .offer .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch}
+ .offer .actions .btn{position:relative;min-width:0;width:100%;min-height:68px;padding:12px 24px 12px 8px;font-size:.875rem;line-height:1.25;text-align:center}
+ .offer .actions .btn-label{min-width:0;overflow-wrap:normal}
+ .offer .actions .action-arrow{position:absolute;right:7px;top:50%;width:14px;height:14px;transform:translateY(-50%)}
+}
+@media(max-width:779px) and (hover:hover) and (pointer:fine){
+ .offer .actions .action-arrow{right:auto;left:50%;height:72%;width:auto;transform:translate(-180%,80%)}
+ .offer .actions .btn:hover .action-arrow{transform:translate(-50%,-50%)}
+}
 </style>
 </head>
 <body id="top"><div class="wrap">
