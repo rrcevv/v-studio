@@ -17,7 +17,12 @@ function resetEntryPosition() {
 resetEntryPosition();
 window.addEventListener('pageshow', event => {
   // Keep a section chosen by the visitor while the previews are loading.
-  if (!location.hash) resetEntryPosition();
+  if (!location.hash) {
+    resetEntryPosition();
+    return;
+  }
+  const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (target) target.scrollIntoView({behavior: 'instant', block: 'start'});
 });
 </script>
 <style>
