@@ -147,6 +147,7 @@ header .brand:focus-visible .brand-name>span{opacity:1;transform:translateX(0)}
 .workgrid figure>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#f4f4f4}
 .workgrid figcaption{margin-top:16px;font-size:clamp(1.15rem,2vw,1.7rem);line-height:1.2;letter-spacing:-.035em}
 .workgrid{row-gap:48px}
+.contact-email{display:inline-block;margin-top:22px;font-size:clamp(1.2rem,2.3vw,2rem);letter-spacing:-.035em;overflow-wrap:anywhere;transition:color .2s ease}.contact-email:hover{color:var(--muted)}
 </style>
 </head>
 <body id="top"><div class="wrap">
@@ -162,7 +163,7 @@ header .brand:focus-visible .brand-name>span{opacity:1;transform:translateX(0)}
 <li class="row"><div><h3>Проверяете сайт по ссылке</h3><p>Верстаю остальные блоки и отправляю ссылку для проверки на вашем телефоне.</p></div></li>
 <li class="row"><div><h3>Публикую на вашем домене</h3><p>Вношу правки и запускаю сайт после вашего подтверждения.</p></div></li>
 </ol></section>
-<section class="section contact" id="contact"><h2 class="section-title">Обсудим ваш сайт?</h2><div><p>Расскажите, что продаёте и к какой дате нужен сайт.</p><span class="pending">Контакт для заявок появится здесь</span></div></section>
+<section class="section contact" id="contact"><h2 class="section-title">Обсудим ваш сайт?</h2><div><p>Расскажите, что продаёте и к какой дате нужен сайт.</p><a class="contact-email" href="mailto:rrcev1@gmail.com">rrcev1@gmail.com</a></div></section>
 </main><footer><span>V Studio</span><a class="textlink" href="#top">Наверх</a></footer></div><script>
 document.querySelector('.brand').addEventListener('click', event => {
   if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
